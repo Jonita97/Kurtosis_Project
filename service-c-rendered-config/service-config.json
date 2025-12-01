@@ -1,0 +1,4 @@
+{
+    "service-a": [{"name": "service-a-1", "uri": "172.16.0.5:8501"},{"name": "service-a-2", "uri": "172.16.0.8:8501"}],
+    "service-b": [{"name": "service-b-1", "uri": "172.16.0.6:8501"},{"name": "service-b-2", "uri": "172.16.0.9:8501"}]
+}
